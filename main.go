@@ -48,6 +48,7 @@ func main() {
 		})
 	})
 	router.Run(":3001")
+	log.Printf("Makeline-service running on port 3001")
 }
 
 // OrderMiddleware is a middleware function that injects the order service into the request context
